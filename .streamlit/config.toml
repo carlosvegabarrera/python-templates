@@ -1,0 +1,6 @@
+[server]
+port = 8010     #Puerto personalizado
+headless = true     #Inicia el servicio sin arrancar el navegador por default del servidor
+
+[browser]
+gatherUsageStats = false    #Deshabilita el envío de datos de uso anónimos a los servidores de Streamlit
